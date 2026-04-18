@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Caesar Cipher",
+    "text": "The Caesar cipher shifts every letter in the text by a fixed number of positions in the alphabet. For example, with a shift of 3, A becomes D, B becomes E, and so on. It is one of the oldest and simplest encryption techniques. The decoder tries all 25 possible shifts and shows you every result along with how likely each one is to be real English text."
+  },
+  {
+    "name": "Atbash Cipher",
+    "text": "The Atbash cipher replaces each letter with its mirror opposite in the alphabet. A becomes Z, B becomes Y, C becomes X, and so on. It works the same way in both directions — encoding and decoding are the same operation. Originally used in the Hebrew alphabet, it requires no key and is simple to apply by hand."
+  },
+  {
+    "name": "ASCII Decoder",
+    "text": "ASCII (American Standard Code for Information Interchange) represents each character as a number. For example, 72 is 'H', 101 is 'e', 108 is 'l', and so on. If you have a sequence of numbers separated by spaces, commas, or semicolons, the ASCII decoder converts them back into readable text. Example input: 72 101 108 108 111 → Hello."
+  }
+]

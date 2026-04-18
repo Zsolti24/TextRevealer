@@ -1,0 +1,131 @@
+@use './variables' as *;
+
+.navbar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 220px;
+  height: 100vh;
+  background-color: $panel-bg;
+  box-shadow: -2px 0 8px $shadow;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.2rem;
+}
+
+.user-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+  width: 196px;
+  color: $text-color;
+  margin-bottom: 1.5rem;
+  padding-top: 2rem;
+  padding-left: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid $input-border;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-left: 0.5rem;
+  width: calc(220px - 1.5rem);
+
+  a,
+  button {
+    text-decoration: none;
+    text-align: left;
+    padding: 0.5rem;
+    border-radius: 6px;
+    font-size: 1em;
+    background-color: transparent;
+    color: $text-color;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+    font-weight: 500;
+  }
+
+  a:hover,
+  button:hover {
+    background-color: rgba(74, 124, 191, 0.2);
+    color: $btn-bg;
+  }
+
+  a.active {
+    background-color: rgba(74, 124, 191, 0.25);
+    color: $btn-bg;
+    font-weight: 600;
+  }
+
+  button {
+    text-align: left;
+  }
+}
+.logout-btn{
+  font-weight: 550;
+    color: $text-color;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.hamburger {
+  display: none;
+}
+
+@media only screen and (max-width: 900px) {
+  .navbar {
+    left: -220px;
+    transition: left 0.3s ease;
+    z-index: 100;
+
+    &.navbar--open {
+      left: 0;
+    }
+  }
+
+
+  .hamburger {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: space-between;
+    position: fixed;
+    top: 0.75rem;
+    left: 0.75rem;
+    width: 36px;
+    height: 36px;
+    padding: 8px !important;
+    background: $panel-bg !important;
+    border: 1px solid $input-border !important;
+    border-radius: 6px;
+    cursor: pointer;
+    z-index: 200;
+
+    &:hover {
+      background: $input-border !important;
+    }
+
+    span {
+      display: block;
+      width: 100%;
+      height: 2px;
+      background-color: $text-color;
+      border-radius: 2px;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+      transform-origin: center;
+    }
+
+    &.hamburger--open {
+      display: none !important;
+    }
+  }
+
+  .nav-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 99;
+  }
+}
